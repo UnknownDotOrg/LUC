@@ -28,5 +28,5 @@ That's it! To test it, log out and log back in and see the program automatically
 ## Tested on
 LUC has been tested on the following operating systems:
 - Debian 13 with XFCE
-- Lubuntu 26.04.1 LTS
+- Lubuntu 26.04.1 LTS [with LXQt]
 - Linux Mint 22.3 with XFCE
