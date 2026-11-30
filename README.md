@@ -1,5 +1,5 @@
-# DUC (Debian Update Checker)
-DUC is a small program that checks for updates on Debian.
+# LUC (Linux Update Checker) (previously DUC, won't change the filenames.)
+LUC is a small program that checks for updates on Linux distributions.
 
 ## Launch it on startup
 To make it automatically launch on startup, open a terminal and enter these commands:
